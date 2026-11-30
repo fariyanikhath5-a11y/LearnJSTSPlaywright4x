@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "TypeScript: check current file (no emit)",
+      "type": "shell",
+      "command": "tsc",
+      "args": [
+        "--noEmit",
+        "--ignoreConfig",
+        "--target",
+        "es2022",
+        "--moduleDetection",
+        "force",
+        "${file}"
+      ],
+      "problemMatcher": "$tsc",
+      "group": "build"
+    }
+  ]
+}

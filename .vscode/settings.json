@@ -1,5 +1,5 @@
 {
   "code-runner.executorMap": {
-    "typescript": "node"
+    "typescript": "powershell -NoProfile -ExecutionPolicy Bypass -File \"$workspaceRoot\\.vscode\\run-typescript.ps1\" $fullFileName"
   }
 }
