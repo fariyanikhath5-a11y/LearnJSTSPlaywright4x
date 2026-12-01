@@ -3,7 +3,7 @@ param(
     [string]$FilePath
 )
 
-$compilerOutput = & tsc --noEmit --ignoreConfig --target es2022 --moduleDetection force $FilePath 2>&1
+$compilerOutput = & tsc --noEmit --ignoreConfig --target es2022 --moduleDetection force --types node --skipLibCheck $FilePath 2>&1
 $compilerExitCode = $LASTEXITCODE
 
 if ($compilerOutput) {
